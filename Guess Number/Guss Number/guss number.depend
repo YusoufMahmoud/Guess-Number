@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1753548680 source:d:\guess number game\guss number\main.cpp
+	<iostream>
+	<algorithm>
+	<cstdlib>
+	<ctime>
+
+1759260676 source:d:\guess number\guss number\main.cpp
+	<iostream>
+	<algorithm>
+	<cstdlib>
+	<ctime>
+
